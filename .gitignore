@@ -1,0 +1,4 @@
+# ローカル専用・自動生成物は管理しない
+settings.local.json
+.DS_Store
+Thumbs.db
